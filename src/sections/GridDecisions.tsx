@@ -54,7 +54,7 @@ export function ProjectRow({ r }: { r: CatalogueRecord }) {
       <div className="flex items-center gap-4 sm:flex-col sm:items-end sm:gap-2">
         <ImpactMark impact={projectImpact(r)} />
         {r.sources[0]?.link && (
-          <a href={r.sources[0].link.trim()} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-xs text-brand-300 hover:text-brand-200">
+          <a href={r.sources[0].archive || r.sources[0].link.trim()} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-xs text-brand-300 hover:text-brand-200">
             Source <ArrowUpRight size={12} />
           </a>
         )}
@@ -90,7 +90,7 @@ export default function GridDecisions() {
   const tab = (id: string, label: string, n: number) => (
     <button key={id} type="button" role="tab" aria-selected={id === 'All' ? !chosen.length : chosen.includes(id)} onClick={() => pick(id)}
       className={`shrink-0 rounded-full px-3 py-1.5 text-sm transition-colors ${(id === 'All' ? !chosen.length : chosen.includes(id)) ? 'bg-ink-50 text-ink-950' : 'text-ink-400 hover:bg-ink-800/70 hover:text-ink-100'}`}>
-      {label} <span className="tabular ml-1 text-xs text-ink-600">{n}</span>
+      {label} <span className="tabular ml-1 text-xs text-ink-600">{n.toLocaleString('en')}{id === 'All' ? ' projects' : ''}</span>
     </button>
   );
 

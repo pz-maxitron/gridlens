@@ -1,5 +1,143 @@
 [
   {
+    "date": "28 Nov 2026",
+    "tag": "reclassified",
+    "title": "Training, studied-only and funder mentions no longer count as use",
+    "description": "A random-sample audit found that about 1 in 7 published projects did not show real use of the tool. 1,066 flagged rows were reviewed: 548 are no longer counted (training or courses only, organization only studied by others, funder or data provider only, job ads, sales pages, tool only cited). Where the evidence names who did the modelling, that organization is credited instead (21 rows). Roles were corrected on 215 rows, mostly university co-authors now shown as research users and clients as commissioners. Buying or renewing a licence still counts as use, and vendors running their own tool for a study count as users."
+  },
+  {
+    "date": "28 Nov 2026",
+    "tag": "reclassified",
+    "title": "Decision categories re-checked; 18 held-back projects published",
+    "description": "The decision category of 516 projects added by the automated pipeline was re-checked; 128 changed (mostly to System operation and Grid planning). 18 held-back findings with clear evidence are now published, e.g. APG's regional investment plan, Illinois Power Agency's resource adequacy study and South Africa's IRP review."
+  },
+  {
+    "date": "28 Nov 2026",
+    "tag": "reclassified",
+    "title": "One name per organization; ambiguous tool names checked",
+    "description": "74 spellings of the same organization merged (e.g. DNV, Jacobs, USEA, TNB, university departments into their university), so each organization is counted once. Rows where SDDP meant the optimisation method rather than PSR's software, or LEAP an unrelated acronym, are no longer counted."
+  },
+  {
+    "date": "28 Nov 2026",
+    "tag": "added",
+    "title": "PLEXOS: older studies from 2010 on",
+    "description": "Search for PLEXOS documents from 2010 on: regulators, system operators, ministries and consultancies across Europe, Asia, Africa and the Americas, including the Irish SEM market model and national power development plans."
+  },
+  {
+    "date": "28 Nov 2026",
+    "tag": "added",
+    "title": "SDDP: older planning and operation studies",
+    "description": "Search for SDDP documents from 2010 on: system operators and ministries in Central and South America, Pakistan, New Zealand and World Bank studies. Papers about the stochastic dual dynamic programming method itself are not counted as SDDP use."
+  },
+  {
+    "date": "28 Nov 2026",
+    "tag": "added",
+    "title": "OpenDSS: distribution utilities and universities worldwide",
+    "description": "Worldwide search for OpenDSS users: distribution utilities (Brazil, Ecuador, Australia, UK, Korea), national labs (NREL, PNNL, ORNL, Sandia) and over 100 universities, mostly hosting-capacity, DER-integration and power-quality studies."
+  },
+  {
+    "date": "27 Nov 2026",
+    "tag": "added",
+    "title": "SERVM: utility and ISO resource adequacy studies",
+    "description": "Worldwide search for SERVM users: SPP, CPUC, Duke Energy, ERCOT/PUCT, MISO, PJM, Hydro-Québec, SMUD, TVA and consultants E3 and Brattle, mostly loss-of-load and ELCC studies."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "added",
+    "title": "8 projects from tool vendors' and communities' own pages",
+    "description": "Customer stories, case studies and reference lists on the tool vendors' and communities' sites were read for named users not yet in the data: 8 new projects, e.g. Statnett's and Svenska kraftnät's BID3 market analyses, Mott MacDonald's PLEXOS power sector master plan for Uzbekistan, EWEC, PJM and E3 with PLEXOS, SMA's PowerFactory EMT benchmark and NREL's LEAP scenarios of US federal energy use. Each entry quotes the vendor's or community's page."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "added",
+    "title": "PSS/E: 171 more projects from a country-by-country search",
+    "description": "Every country was searched for documented use of Siemens PSS/E since 2010: grid operators' development plans and grid codes, regulators' rules, tenders and licence renewals, development-bank studies and theses. PSS/E now has 219 projects in 99 countries from 193 organizations, among them CEPS, Fingrid, Statnett, Elering, Litgrid, Ukrenergo, KOSTT, EirGrid, UETCL, Kenya Power and Nigeria's regulator NERC, which requires PSS/E for technical audits. Each entry quotes the passage naming PSS/E."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "reclassified",
+    "title": "Six more placeholder titles replaced",
+    "description": "Six recently published projects whose title was a web address, file name or \"Untitled\" now have a title describing the study, e.g. \"IPTO technical guideline for connecting electricity storage modules\"."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "coverage",
+    "title": "101 more grid operator and regulator projects, organization websites, archived copies of dead links",
+    "description": "Grid operators and regulators with a single documented project were searched again on their own sites and in their planning reports, grid codes and tenders: 101 more documented uses (e.g. NYISO and IESO with PSS/E, ESO Bulgaria with Antares, TransnetBW with BID3, Kahramaa with PLEXOS, CND Honduras with SDDP), each with the quoted passage. 1,690 organizations now link to their website. Every source link was checked; 176 that no longer work now open an archived copy (archive.org)."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "coverage",
+    "title": "46 more projects published, mixed projects split, organization types corrected",
+    "description": "Unpublished entries were read again against the same rules as published ones; 46 whose quote names the tool and shows the organization using it are now published (e.g. MISO with PROMOD, Statnett and Energinet with BID3, EGAT with PowerFactory, IPTO with PSCAD). Seven projects that combined different studies (e.g. two editions of ENTSO-E's adequacy forecast, the Indonesian and Vietnamese energy outlooks) are now separate, and 46 organization types were corrected (e.g. Terna and Litgrid are transmission operators, Ofgem a regulator)."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "reclassified",
+    "title": "Studied organizations no longer counted as users; clearer titles; evidence re-checked",
+    "description": "Organizations whose system was only modelled by others (the subject of a study) are still shown with the project but no longer counted as users of the tool; 18 of them were found to have taken part and now have their real role. 570 project titles that were web addresses, file names or placeholders were rewritten from the sources. 468 projects whose quote did not name the tool were checked against their sources again: on 350 the tool is named, 56 without evidence of the tool were unpublished."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "coverage",
+    "title": "Study dates for 800 more projects",
+    "description": "Undated projects were dated again from their sources: publication dates on the page or in the PDF, journal records (Crossref), and a web search for the published report or paper, each with the passage that states the date. Founding, copyright, update and target years do not count. 90% of projects now have a year, up from 69%; where the date comes from is noted on each entry."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "reclassified",
+    "title": "Duplicates merged, vendors no longer listed as users",
+    "description": "483 projects that were the same study found on several pages (a paper and its preprint, a consultant's and its client's description of one report) are merged into one project with all its organizations, and 46 organizations spelled several ways now have one name. Tool vendors (Energy Exemplar, PSR, AFRY) and a funder (USAID) are no longer listed as users, and tool categories outside a tool's scope are corrected."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "reclassified",
+    "title": "New decision categories",
+    "description": "Every project is now sorted by the decision its modelling informed, in nine categories: long-term pathways, generation and storage, grid planning, adequacy, operations, markets and prices, connection and stability, policy and regulation, and not specified. Each project was read and classified again from its title, use case and source quote; who made a study (a university, a consultancy) is no longer a category. Projects without a stated purpose fell from 51% to 24%."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "added",
+    "title": "Calliope projects from a worldwide search",
+    "description": "A country-by-country search and a deep dive add Calliope projects: national and regional energy system studies by universities, research institutes and energy agencies, mostly in Europe. TU Delft, where Calliope is developed, is not listed as a user."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "added",
+    "title": "pandapower projects from a worldwide search",
+    "description": "A country-by-country search and a deep dive add pandapower projects worldwide: distribution and transmission grid studies by grid operators, utilities, consultancies and universities, mostly in Europe. The University of Kassel and Fraunhofer IEE, which develop pandapower, are not listed as users."
+  },
+  {
+    "date": "26 Nov 2026",
+    "tag": "added",
+    "title": "OSeMOSYS projects from a worldwide search",
+    "description": "A country-by-country search and a deep dive add OSeMOSYS projects worldwide, mostly national energy and climate plans by governments, ministries and universities in Africa, Latin America and Asia, often built in capacity-building programmes such as Climate Compatible Growth. KTH, where OSeMOSYS was developed, funders and project names are not listed as users."
+  },
+  {
+    "date": "25 Nov 2026",
+    "tag": "removed",
+    "title": "INTEGRAL no longer tracked",
+    "description": "A worldwide country-by-country search and a deep dive found almost no public evidence of who uses FGH's INTEGRAL, so GridLens no longer tracks it. Its one TransnetBW entry stays in the raw dataset."
+  },
+  {
+    "date": "24 Nov 2026",
+    "tag": "added",
+    "title": "PSCAD projects from a worldwide search",
+    "description": "A country-by-country search and a deep dive add PSCAD projects worldwide: electromagnetic transient studies by grid operators such as Energinet, TenneT, ONS, NESO and PSE, utilities, engineering consultancies and universities, often for HVDC links, wind and solar grid connection and grid-code compliance. Manitoba Hydro International, which develops PSCAD, and its local resellers are not listed as users."
+  },
+  {
+    "date": "24 Nov 2026",
+    "tag": "added",
+    "title": "LEAP projects from a worldwide search",
+    "description": "A country-by-country search and a deep dive add about 500 LEAP projects in 153 countries, mostly national energy plans and climate pledges (NDCs) by governments and ministries in Africa, Asia, Latin America, the Caribbean and the Pacific, with regional bodies such as UN ESCAP and APERC. The Stockholm Environment Institute, which develops LEAP, is not listed as a user."
+  },
+  {
+    "date": "23 Nov 2026",
+    "tag": "added",
+    "title": "Balmorel projects from a worldwide search",
+    "description": "A country-by-country search and a deep dive add about 255 Balmorel projects in 60 countries: Nordic and Baltic system studies, and national energy outlooks built with energy agencies in Vietnam, Indonesia, Mexico, China, Egypt, Ethiopia and South Africa. RAM-løse edb, which developed Balmorel, and funders are not listed as users."
+  },
+  {
     "date": "22 Nov 2026",
     "tag": "added",
     "title": "Sienna projects from a worldwide search",

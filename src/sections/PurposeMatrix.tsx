@@ -3,6 +3,8 @@ import { useChart } from '../lib/chartFilters';
 import { DECISION_INFO, OTHER_DECISION, purposeMatrix } from '../lib/insights';
 import { Link, navigate, slug } from '../lib/router';
 import { isOpenSource } from '../lib/tools';
+import { alphaHex, OPEN_SOURCE, PROPRIETARY } from '../lib/colors';
+import { LicenceLegend } from '../components/common/AdoptionRanking';
 import ChartCard from '../components/chart/ChartCard';
 import Segmented from '../components/chart/Segmented';
 import EmptyState from '../components/common/EmptyState';
@@ -31,6 +33,7 @@ export default function PurposeMatrix() {
       fields={['country', 'period', 'impact', 'sector', 'license', 'orgType', 'evidenceStrength', 'search']}
       actions={<Segmented label="Show" value={mode} onChange={setMode} options={[{ id: 'count', label: 'Projects' }, { id: 'share', label: '% of tool' }]} />}
     >
+      <div className="mb-3"><LicenceLegend /></div>
       {m.rows.length === 0 ? (
         <EmptyState />
       ) : (
@@ -38,7 +41,7 @@ export default function PurposeMatrix() {
           <table className="w-full min-w-[720px] border-separate border-spacing-[3px] text-sm" onMouseLeave={() => setAt(null)}>
             <thead>
               <tr>
-                <th className="sticky left-0 z-10 bg-[#0c0f1b] pb-2 text-left align-bottom text-xs font-normal text-ink-500">Tool</th>
+                <th className="sticky left-0 z-10 bg-[#0c0f1b] pb-2 text-left align-bottom text-xs font-normal text-ink-500">{mode === 'share' ? '% of each tool’s projects' : 'Number of projects'}</th>
                 {m.decisions.map((d, ci) => (
                   <th key={d} scope="col" className={`group relative w-[10%] px-1 pb-2 align-bottom text-xs font-medium leading-tight transition-colors ${at?.c === ci ? 'text-ink-50' : ci === na ? 'italic text-ink-500' : 'text-ink-300'}`}>
                     <span tabIndex={0} className="cursor-help underline decoration-ink-600 decoration-dotted underline-offset-4 outline-none group-hover:text-ink-50 focus:text-ink-50">
@@ -71,7 +74,9 @@ export default function PurposeMatrix() {
                         className={`tabular h-9 cursor-pointer rounded-[3px] text-center text-xs transition-[opacity,box-shadow] duration-150 ${
                           at && at.r !== ri && at.c !== j ? 'opacity-40' : ''} ${at?.r === ri && at?.c === j ? 'shadow-[0_0_0_2px_#f4efe6]' : ''}`}
                         style={{
-                          background: !c ? 'rgba(31, 34, 52, 0.5)' : unknown ? `rgba(125, 134, 168, ${0.12 + 0.45 * strength})` : `rgba(242, 112, 63, ${0.1 + 0.8 * strength})`,
+                          // Licence colour as in the other charts; the not-specified column stays neutral grey.
+                          background: !c ? 'rgba(31, 34, 52, 0.5)' : unknown ? `rgba(205, 202, 211, ${0.06 + 0.3 * strength})`
+                            : (isOpenSource(row.tool) ? OPEN_SOURCE : PROPRIETARY) + alphaHex(0.1 + 0.8 * strength),
                           color: !unknown && strength > 0.45 ? '#080a13' : '#cdcad3',
                         }}>
                         {label}

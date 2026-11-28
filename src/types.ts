@@ -49,6 +49,8 @@ export interface ProjectSource {
   link: string;
   quote: string;
   source_type: string;
+  /** archive.org copy when the source link no longer works. */
+  archive?: string;
 }
 
 export interface Filters {
@@ -64,7 +66,7 @@ export interface Filters {
   license: string;
   evidenceStrength: string;
   sourceGroup: string;
-  /** Grid decision type (decision_type; 'Other / General Modeling' = not specified), or 'All'. */
+  /** Grid decision type (decision_type; 'Not specified' = not specified), or 'All'. */
   decision: string;
   /** Project impact: 'high' | 'medium' | 'low', or 'All'. */
   impact: string;

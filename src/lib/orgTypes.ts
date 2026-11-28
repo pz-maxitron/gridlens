@@ -18,16 +18,22 @@ export const ORG_GROUPS: { id: string; label: string; categories: string[] }[] =
 const GROUP_OF = new Map(ORG_GROUPS.flatMap((g) => g.categories.map((c) => [c, g.id] as const)));
 const LABEL_OF = new Map(ORG_GROUPS.map((g) => [g.id, g.label]));
 
+/** Organizations that used or commissioned the modelling; those only modelled by others are not counted as users. */
+export function usersOf<T extends { role?: string }>(orgs: T[]): T[] {
+  return orgs.filter((o) => o.role !== 'subject_of_study');
+}
+
 export function orgGroup(r: Pick<CatalogueRecord, 'institution_category'>): string {
   return GROUP_OF.get(r.institution_category ?? '') ?? 'other';
 }
 
 /**
  * Two broad sectors for "who adopts this tool": industry & government (grid operators, utilities,
- * regulators, ministries, consultancies, international bodies) and academia & research.
+ * regulators, ministries, consultancies, international bodies, industry associations and other
+ * organizations) and academia & research. Every organization is in exactly one of them.
  */
 export const SECTORS: { id: string; label: string; groups: string[] }[] = [
-  { id: 'industry', label: 'Industry & government', groups: ['grid_operator', 'utility', 'regulator', 'government', 'consultancy', 'international'] },
+  { id: 'industry', label: 'Industry & government', groups: ['grid_operator', 'utility', 'regulator', 'government', 'consultancy', 'international', 'other'] },
   { id: 'academia', label: 'Academia & research', groups: ['research'] },
 ];
 const SECTOR_OF = new Map(SECTORS.flatMap((s) => s.groups.map((g) => [g, s.id] as const)));

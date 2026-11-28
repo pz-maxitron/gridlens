@@ -68,6 +68,12 @@ export default function Methodology({ catalogue }: { catalogue: CatalogueRecord[
               delivering one as a consultant. Training courses, software resale and passing mentions are not counted.
             </p>
             <p>
+              The list is deliberately short: GridLens follows the most widely used tools for grid decisions, up to about
+              30, not every energy model. A tool is added when public sources show grid operators, utilities, regulators or
+              ministries in several countries using it; you can <a className="text-brand-300 hover:text-brand-200"
+              href="https://github.com/open-energy-transition/gridlens/issues/new?template=suggest_tool.yml" target="_blank" rel="noreferrer">suggest one</a>.
+            </p>
+            <p>
               Today the catalogue holds {catalogue.length.toLocaleString('en')} projects in {countries} countries.
             </p>
           </Block>
@@ -75,7 +81,7 @@ export default function Methodology({ catalogue }: { catalogue: CatalogueRecord[
           <Block id="sources" title="Where the evidence comes from">
             <ul className="list-disc space-y-2 pl-5">
               <li><strong>Organizations’ own publications</strong>: reports, plans, studies and news on their websites, found by searching each country and by reading the sites of heavy users.</li>
-              <li><strong>Vendor and community case studies</strong>, credited to the client that used the tool, never to the vendor itself.</li>
+              <li><strong>Vendor and community case studies</strong>, credited to the client that used the tool, and to the vendor only when its own team ran the study.</li>
               <li><strong>Scholarly publications</strong> from <a className="text-brand-300 hover:text-brand-200" href="https://openalex.org" target="_blank" rel="noreferrer">OpenAlex</a> whose abstract reports using a tool, credited to the authors’ institutions.</li>
               <li><strong>Public user lists</strong> maintained by tool communities, each entry checked against its own source.</li>
               <li><strong>Code contributions</strong> to open-source tools from the public GitHub API (see <a className="text-brand-300 hover:text-brand-200" href="#contributions">code contributions</a>).</li>
@@ -155,7 +161,7 @@ export default function Methodology({ catalogue }: { catalogue: CatalogueRecord[
               ))}
               <div><dt className="font-medium text-ink-100">Decision-makers</dt><dd>Grid and system operators, utilities, regulators and ministries: the organizations whose own decisions the modelling informs.</dd></div>
               <div><dt className="font-medium text-ink-100">Grid decision</dt><dd>The kind of decision a project supports, taken from the source. When the source does not state it, the project says “decision inferred”.</dd></div>
-              <div><dt className="font-medium text-ink-100">Adoption</dt><dd>Distinct organizations with at least one documented project. One organization counts once per tool, however many projects it ran.</dd></div>
+              <div><dt className="font-medium text-ink-100">Adoption</dt><dd>Distinct organizations with at least one documented project. One organization counts once per tool, however many projects it ran. Organizations whose system was only modelled by others (the subject of a study) are shown with the project but not counted as users.</dd></div>
               <div><dt className="font-medium text-ink-100">Evidence strength</dt><dd>How directly the source shows the use, as rated when the entry was checked. Every project links its sources, so you can judge for yourself.</dd></div>
             </dl>
           </Block>
